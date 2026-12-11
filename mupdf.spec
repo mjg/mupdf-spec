@@ -57,6 +57,8 @@ Patch:		0002-scripts-wrap-parse.py-has_refs-recover-definition-cu.patch
 Patch:		0003-scripts-wrap-parse.py-get_members-recover-definition.patch
 Patch:		0004-scripts-wrap-parse.py-get_members-test-cursor.kind-n.patch
 Patch:		0005-scripts-wrap-parse.py-get_members-descend-into-anony.patch
+# Upstreamable:
+Patch:		0001-mupdfwrap_test-adjust-to-storable-rejig.patch
 
 BuildRequires:	gcc gcc-c++ make binutils desktop-file-utils coreutils pkgconfig
 BuildRequires:	ctags nodejs pandoc

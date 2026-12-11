@@ -1,0 +1,28 @@
+From 4bd349a14bee3810440c01bae57fd79bd56ffc17 Mon Sep 17 00:00:00 2001
+Message-ID: <4bd349a14bee3810440c01bae57fd79bd56ffc17.1796999530.git.mjg@fedoraproject.org>
+From: Michael J Gruber <mjg@fedoraproject.org>
+Date: Fri, 11 Dec 2026 15:31:32 +0100
+Subject: [PATCH] mupdfwrap_test: adjust to storable rejig
+
+ae198223d ("Rejig store to work with atomics.", 2026-12-08)
+changed fz_storable, so adjust.
+---
+ scripts/mupdfwrap_test.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/scripts/mupdfwrap_test.py b/scripts/mupdfwrap_test.py
+index 7e077981d..79f8debf6 100755
+--- a/scripts/mupdfwrap_test.py
++++ b/scripts/mupdfwrap_test.py
+@@ -296,7 +296,7 @@ def test(path):
+     log(f'Have created scale: a={scale.a} b={scale.b} c={scale.c} d={scale.d} e={scale.e} f={scale.f}')
+ 
+     colorspace = mupdf.FzColorspace(mupdf.FzColorspace.Fixed_RGB)
+-    log(f'colorspace.m_internal.key_storable.storable.refs={colorspace.m_internal.key_storable.storable.refs!r}')
++    log(f'colorspace.m_internal.key_storable.refs={colorspace.m_internal.key_storable.refs!r}')
+     if 0:
+         c = colorspace.fz_clamp_color([3.14])
+         log('colorspace.clamp_color returned c={c}')
+-- 
+2.98.0.rc1.288.g15f7c52f35
+
